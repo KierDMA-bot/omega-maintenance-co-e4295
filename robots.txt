@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://KierDMA-bot.github.io/omega-maintenance-co-e4295/sitemap.xml
+Sitemap: https://omega-maintenance-co-e4295.pages.dev/sitemap.xml
